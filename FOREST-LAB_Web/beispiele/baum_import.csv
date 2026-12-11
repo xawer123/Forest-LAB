@@ -1,3 +1,0 @@
-id;species;lat;lon;status;day;source;active;reviewer;evidence;note;voc;moisture;temp;demo
-TEST-001;Fichte;48.0012;11.0021;suspect;2026-12-01;Simulation;unknown;;Fiktive Sensorauffälligkeit;Nur Testdaten;125;22;19.4;true
-TEST-002;Rotbuche;48.0005;11.0032;unchecked;2026-12-01;Simulation;unknown;;Keine Prüfung;Nur Testdaten;;;;true
